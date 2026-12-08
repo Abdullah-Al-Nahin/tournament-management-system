@@ -1,6 +1,8 @@
 # Tournament Management System (C# / .NET)
 
-A desktop **Tournament Management System** built in **C# (.NET WinForms)** for organizing competitive sports and esports events—covering team registration, fixture scheduling, match score entry, and automated standings.
+**Engineering Case Study:** [Quantum Software Labs — Tournament Management System](https://quantumsoftwarelabs.dev/work/tournament-management-system)
+
+A desktop **Tournament Management System** built in **C# (.NET WinForms)** at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** for organizing competitive sports and esports events—covering team registration, fixture scheduling, match score entry, and automated standings.
 
 ---
 
@@ -40,6 +42,6 @@ A desktop **Tournament Management System** built in **C# (.NET WinForms)** for o
 
 ---
 
-## Author
+## Author & Studio
 
-Built by **[Abdullah Al Nahin](https://github.com/Abdullah-Al-Nahin)** — [Portfolio](https://abdullah-al-nahin.github.io)
+Built by **[Abdullah Al Nahin](https://quantumsoftwarelabs.dev/team/abdullah-al-nahin)** at **[Quantum Software Labs](https://quantumsoftwarelabs.dev)** ([Portfolio](https://abdullah-al-nahin.github.io)).
